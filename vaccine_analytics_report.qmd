@@ -1,0 +1,154 @@
+---
+title: "Vaccine Efficacy, Waning Protection and Trial Decision Rules in R"
+author: "Antonio Hegar"
+format:
+  html:
+    toc: true
+    toc-depth: 2
+    theme: cosmo
+    embed-resources: true
+execute:
+  echo: false
+  warning: false
+  message: false
+---
+
+```{r}
+library(tidyverse)
+library(gt)
+library(scales)
+```
+
+# Executive Summary
+
+This project demonstrates a compact vaccine analytics workflow in R, covering:
+
+-   vaccine efficacy estimation from trial-style case counts;
+-   Bayesian posterior probability that efficacy exceeds decision-relevant thresholds;
+-   simulated real-world vaccine effectiveness using time-to-event methods;
+-   waning protection and booster-timing scenarios;
+-   group sequential trial decision boundaries.
+
+The goal is to connect statistical vaccine evidence with infectious disease strategy, medical-countermeasure planning, regulatory interpretation and market-access relevance.
+
+# 1. Frequentist Vaccine Efficacy
+
+```{r}
+ve_table <- read_csv("outputs/tables/frequentist_ve_table.csv", show_col_types = FALSE)
+
+ve_table %>%
+  gt() %>%
+  tab_header(
+    title = "Vaccine Efficacy Estimates from Trial-Style Case Counts",
+    subtitle = "VE calculated as 1 - risk ratio"
+  )
+```
+
+![](../outputs/figures/01_frequentist_ve_forest_plot.png)
+
+# 2. Bayesian Probability of Clinically Meaningful VE
+
+```{r}
+bayes_summary <- read_csv("outputs/tables/bayesian_ve_summary.csv", show_col_types = FALSE)
+
+bayes_summary %>%
+  gt() %>%
+  tab_header(
+    title = "Bayesian Vaccine Efficacy Summary",
+    subtitle = "Posterior probabilities that VE exceeds selected thresholds"
+  ) %>%
+  fmt_percent(
+    columns = c(median_ve, lower_95, upper_95, prob_ve_gt_30, prob_ve_gt_50, prob_ve_gt_70),
+    decimals = 1
+  )
+```
+
+![](../outputs/figures/02_bayesian_ve_posterior_density.png)
+
+![](../outputs/figures/03_bayesian_threshold_probabilities.png)
+
+# 3. Real-World Vaccine Effectiveness
+
+This module uses a simulated cohort to demonstrate real-world vaccine effectiveness estimation using a Cox proportional hazards model. The portfolio interpretation is that real-world vaccine effectiveness depends on outcome definition, follow-up, censoring, confounding adjustment and risk stratification.
+
+```{r}
+ve_cox <- read_csv("outputs/tables/cox_model_ve_estimate.csv", show_col_types = FALSE)
+
+ve_cox %>%
+  transmute(
+    `Hazard ratio` = round(hazard_ratio, 3),
+    `Lower 95% CI` = round(conf_low, 3),
+    `Upper 95% CI` = round(conf_high, 3),
+    `Estimated VE` = percent(ve, accuracy = 0.1),
+    `VE lower 95% CI` = percent(ve_low, accuracy = 0.1),
+    `VE upper 95% CI` = percent(ve_high, accuracy = 0.1)
+  ) %>%
+  gt() %>%
+  tab_header(
+    title = "Cox Model-Based Vaccine Effectiveness Estimate",
+    subtitle = "VE estimated as 1 - adjusted hazard ratio"
+  )
+```
+
+![](../outputs/figures/04_real_world_cohort_survival_curve.png)
+
+# 4. Waning Protection and Booster Scenarios
+
+This module demonstrates how waning protection can be translated into booster-timing scenarios. The values are illustrative and are intended to demonstrate analytical structure rather than product-specific estimates.
+
+```{r}
+waning_threshold <- read_csv("outputs/tables/waning_threshold_table.csv", show_col_types = FALSE)
+
+waning_threshold %>%
+  gt() %>%
+  tab_header(
+    title = "First Week Where VE Falls Below 50%",
+    subtitle = "Illustrative booster-timing scenario analysis"
+  )
+```
+
+![](../outputs/figures/05_waning_booster_scenarios.png)
+
+# 5. Group Sequential Trial Decision Rules
+
+This module uses a simplified group sequential design to demonstrate interim monitoring for efficacy and futility.
+
+```{r}
+gs_table <- read_csv("outputs/tables/group_sequential_boundaries.csv", show_col_types = FALSE)
+
+gs_table %>%
+  gt() %>%
+  tab_header(
+    title = "Illustrative Interim Analysis Boundaries",
+    subtitle = "Simplified group sequential design"
+  )
+```
+
+![](../outputs/figures/06_group_sequential_trial_boundaries.png)
+
+# 6. Strategic Implications
+
+```{r}
+exec <- read_csv("outputs/tables/executive_summary_messages.csv", show_col_types = FALSE)
+
+exec %>%
+  gt() %>%
+  tab_header(
+    title = "Strategic Interpretation"
+  )
+```
+
+The main strategic lesson is that vaccine evidence cannot be interpreted from point estimates alone. A decision-ready vaccine evidence story should connect:
+
+-   disease burden;
+-   target population;
+-   efficacy and effectiveness;
+-   durability of protection;
+-   uncertainty;
+-   booster or repeat-dose implications;
+-   trial decision rules;
+-   access and implementation feasibility.
+
+# 7. Limitations
+
+This project is designed as a portfolio demonstration. Trial counts and cohort data are illustrative or simulated. The analysis should not be interpreted as product-specific evidence. The value of the project is methodological and strategic: it demonstrates how vaccine analytics can be structured, visualised and translated into decision-relevant outputs.
