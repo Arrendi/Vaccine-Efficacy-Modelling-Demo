@@ -1,0 +1,213 @@
+week,scenario,ve
+0,No booster,0.88
+0,Booster at 6 months,0.88
+0,Booster at 9 months,0.88
+0,High-risk booster at 6 months,0.78
+1,No booster,0.8582727225849327
+1,Booster at 6 months,0.8582727225849327
+1,Booster at 9 months,0.8582727225849327
+1,High-risk booster at 6 months,0.7569475161678364
+2,No booster,0.8370818935606283
+2,Booster at 6 months,0.8370818935606283
+2,Booster at 9 months,0.8370818935606283
+2,High-risk booster at 6 months,0.734576336195714
+3,No booster,0.8164142679691265
+3,Booster at 6 months,0.8164142679691265
+3,Booster at 9 months,0.8164142679691265
+3,High-risk booster at 6 months,0.712866324511558
+4,No booster,0.7962569278716444
+4,Booster at 6 months,0.7962569278716444
+4,Booster at 9 months,0.7962569278716444
+4,High-risk booster at 6 months,0.6917979406393828
+5,No booster,0.776597274274444
+5,Booster at 6 months,0.776597274274444
+5,Booster at 9 months,0.776597274274444
+5,High-risk booster at 6 months,0.6713522216115451
+6,No booster,0.7574230192540509
+6,Booster at 6 months,0.7574230192540509
+6,Booster at 9 months,0.7574230192540509
+6,High-risk booster at 6 months,0.6515107649007922
+7,No booster,0.7387221782769025
+7,Booster at 6 months,0.7387221782769025
+7,Booster at 9 months,0.7387221782769025
+7,High-risk booster at 6 months,0.6322557118567459
+8,No booster,0.7204830627086241
+8,Booster at 6 months,0.7204830627086241
+8,Booster at 9 months,0.7204830627086241
+8,High-risk booster at 6 months,0.6135697316319118
+9,No booster,0.7026942725082518
+9,Booster at 6 months,0.7026942725082518
+9,Booster at 9 months,0.7026942725082518
+9,High-risk booster at 6 months,0.5954360055827455
+10,No booster,0.6853446891028363
+10,Booster at 6 months,0.6853446891028363
+10,Booster at 9 months,0.6853446891028363
+10,High-risk booster at 6 months,0.5778382121317399
+11,No booster,0.6684234684379723
+11,Booster at 6 months,0.6684234684379723
+11,Booster at 9 months,0.6684234684379723
+11,High-risk booster at 6 months,0.5607605120769025
+12,No booster,0.6519200341999117
+12,Booster at 6 months,0.6519200341999117
+12,Booster at 9 months,0.6519200341999117
+12,High-risk booster at 6 months,0.5441875343354042
+13,No booster,0.6358240712050236
+13,Booster at 6 months,0.6358240712050236
+13,Booster at 9 months,0.6358240712050236
+13,High-risk booster at 6 months,0.5281043621085685
+14,No booster,0.6201255189524678
+14,Booster at 6 months,0.6201255189524678
+14,Booster at 9 months,0.6201255189524678
+14,High-risk booster at 6 months,0.5124965194557443
+15,No booster,0.6048145653360556
+15,Booster at 6 months,0.6048145653360556
+15,Booster at 9 months,0.6048145653360556
+15,High-risk booster at 6 months,0.49734995826498324
+16,No booster,0.5898816405113626
+16,Booster at 6 months,0.5898816405113626
+16,Booster at 9 months,0.5898816405113626
+16,High-risk booster at 6 months,0.48265104560878985
+17,No booster,0.5753174109142656
+17,Booster at 6 months,0.5753174109142656
+17,Booster at 9 months,0.5753174109142656
+17,High-risk booster at 6 months,0.4683865514735674
+18,No booster,0.5611127734271605
+18,Booster at 6 months,0.5611127734271605
+18,Booster at 9 months,0.5611127734271605
+18,High-risk booster at 6 months,0.45454363685171195
+19,No booster,0.5472588496892176
+19,Booster at 6 months,0.5472588496892176
+19,Booster at 9 months,0.5472588496892176
+19,High-risk booster at 6 months,0.4411098421856389
+20,No booster,0.5337469805471174
+20,Booster at 6 months,0.5337469805471174
+20,Booster at 9 months,0.5337469805471174
+20,High-risk booster at 6 months,0.4280730761533406
+21,No booster,0.5205687206427972
+21,Booster at 6 months,0.5205687206427972
+21,Booster at 9 months,0.5205687206427972
+21,High-risk booster at 6 months,0.4154216047853798
+22,No booster,0.5077158331348283
+22,Booster at 6 months,0.5077158331348283
+22,Booster at 9 months,0.5077158331348283
+22,High-risk booster at 6 months,0.40314404090352546
+23,No booster,0.49518028455012103
+23,Booster at 6 months,0.49518028455012103
+23,Booster at 9 months,0.49518028455012103
+23,High-risk booster at 6 months,0.39122933387152337
+24,No booster,0.4829542397627432
+24,Booster at 6 months,0.4829542397627432
+24,Booster at 9 months,0.4829542397627432
+24,High-risk booster at 6 months,0.37966675964877794
+25,No booster,0.4710300570967115
+25,Booster at 6 months,0.4710300570967115
+25,Booster at 9 months,0.4710300570967115
+25,High-risk booster at 6 months,0.36844591113799147
+26,No booster,0.45940028354969414
+26,Booster at 6 months,0.82
+26,Booster at 9 months,0.45940028354969414
+26,High-risk booster at 6 months,0.76
+27,No booster,0.44805765013464327
+27,Booster at 6 months,0.8053720465338066
+27,Booster at 9 months,0.44805765013464327
+27,High-risk booster at 6 months,0.7434625786389196
+28,No booster,0.43699506733644033
+28,Booster at 6 months,0.7910050406561608
+28,Booster at 9 months,0.43699506733644033
+28,High-risk booster at 6 months,0.7272850076795155
+29,No booster,0.42620562068071893
+29,Booster at 6 months,0.7768943273314746
+29,Booster at 9 months,0.42620562068071893
+29,High-risk booster at 6 months,0.7114594568616304
+30,No booster,0.41568256641209295
+30,Booster at 6 months,0.7630353345651887
+30,Booster at 9 months,0.41568256641209295
+30,High-risk booster at 6 months,0.6959782663097275
+31,No booster,0.4054193272790899
+31,Booster at 6 months,0.749423571922407
+31,Booster at 9 months,0.4054193272790899
+31,High-risk booster at 6 months,0.6808339428253615
+32,No booster,0.395409488423155
+32,Booster at 6 months,0.7360546290729566
+32,Booster at 9 months,0.395409488423155
+32,High-risk booster at 6 months,0.6660191562603237
+33,No booster,0.3856467933691553
+33,Booster at 6 months,0.7229241743624011
+33,Booster at 9 months,0.3856467933691553
+33,High-risk booster at 6 months,0.6515267359687077
+34,No booster,0.37612514011487946
+34,Booster at 6 months,0.7100279534085481
+34,Booster at 9 months,0.37612514011487946
+34,High-risk booster at 6 months,0.6373496673361763
+35,No booster,0.3668385773170874
+35,Booster at 6 months,0.697361787722991
+35,Booster at 9 months,0.3668385773170874
+35,High-risk booster at 6 months,0.6234810883847516
+36,No booster,0.35778130057172725
+36,Booster at 6 months,0.684921573357243
+36,Booster at 9 months,0.35778130057172725
+36,High-risk booster at 6 months,0.6099142864514837
+37,No booster,0.3489476487859937
+37,Booster at 6 months,0.6727032795730215
+37,Booster at 9 months,0.3489476487859937
+37,High-risk booster at 6 months,0.5966426949393905
+38,No booster,0.34033210063996105
+38,Booster at 6 months,0.6607029475362532
+38,Booster at 9 months,0.34033210063996105
+38,High-risk booster at 6 months,0.5836598901390967
+39,No booster,0.3319292711355781
+39,Booster at 6 months,0.6489166890343787
+39,Booster at 9 months,0.82
+39,High-risk booster at 6 months,0.5709595881196334
+40,No booster,0.3237339082308693
+40,Booster at 6 months,0.6373406852165358
+40,Booster at 9 months,0.8053720465338066
+40,High-risk booster at 6 months,0.5585356416868923
+41,No booster,0.3157408895572374
+41,Booster at 6 months,0.6259711853562197
+41,Booster at 9 months,0.7910050406561608
+41,High-risk booster at 6 months,0.5463820374082639
+42,No booster,0.3079452192178167
+42,Booster at 6 months,0.6148045056360139
+42,Booster at 9 months,0.7768943273314746
+42,High-risk booster at 6 months,0.5344928927020192
+43,No booster,0.3003420246648745
+43,Booster at 6 months,0.6038370279540021
+43,Booster at 9 months,0.7630353345651887
+43,High-risk booster at 6 months,0.5228624529900244
+44,No booster,0.29292655365431003
+44,Booster at 6 months,0.5930651987514708
+44,Booster at 9 months,0.749423571922407
+44,High-risk booster at 6 months,0.5114850889124137
+45,No booster,0.2856941712753478
+45,Booster at 6 months,0.5824855278615253
+45,Booster at 9 months,0.7360546290729566
+45,High-risk booster at 6 months,0.5003552936028687
+46,No booster,0.27864035705356677
+46,Booster at 6 months,0.5720945873782454
+46,Booster at 9 months,0.7229241743624011
+46,High-risk booster at 6 months,0.48946768002318747
+47,No booster,0.2717607021254575
+47,Booster at 6 months,0.5618890105460136
+47,Booster at 9 months,0.7100279534085481
+47,High-risk booster at 6 months,0.4788169783558533
+48,No booster,0.26505090648273777
+48,Booster at 6 months,0.5518654906686569
+48,Booster at 9 months,0.697361787722991
+48,High-risk booster at 6 months,0.46839803345334013
+49,No booster,0.25850677628470886
+49,Booster at 6 months,0.5420207800380482
+49,Booster at 9 months,0.684921573357243
+49,High-risk booster at 6 months,0.45820580234291997
+50,No booster,0.25212422123696726
+50,Booster at 6 months,0.5323516888818208
+50,Booster at 9 months,0.6727032795730215
+50,High-risk booster at 6 months,0.4482353517857663
+51,No booster,0.24589925203483842
+51,Booster at 6 months,0.5228550843298541
+51,Booster at 9 months,0.6607029475362532
+51,High-risk booster at 6 months,0.43848185588916994
+52,No booster,0.23982797786993107
+52,Booster at 6 months,0.5135278893991958
+52,Booster at 9 months,0.6489166890343787
+52,High-risk booster at 6 months,0.42894059377071236

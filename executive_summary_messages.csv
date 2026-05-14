@@ -1,0 +1,7 @@
+section,key_message
+Vaccine efficacy,Frequentist VE estimates summarise relative reduction in risk under trial-style conditions.
+Bayesian decision metric,Posterior probabilities help express confidence that VE exceeds clinically meaningful thresholds.
+Real-world effectiveness,"Cox-based cohort analysis estimates vaccine effectiveness while adjusting for age, sex and risk group."
+Waning protection,Waning scenarios show how durability of protection can affect booster timing and recurring demand.
+Trial decision rules,Group sequential designs demonstrate how interim analyses support stop/go decisions.
+Strategic interpretation,"The strongest vaccine value story links disease burden, durable protection, evidence certainty, target population and implementation feasibility."

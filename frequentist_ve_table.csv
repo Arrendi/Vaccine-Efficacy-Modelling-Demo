@@ -1,0 +1,5 @@
+Product,Cases vaccinated,Cases placebo,VE (%),Lower 95% CI (%),Upper 95% CI (%)
+Vaccine A,8,160,95,89.8,97.5
+Vaccine B,14,120,88.3,79.7,93.3
+Vaccine C,35,95,63.2,45.8,75
+Vaccine D,55,105,47.6,27.5,62.2

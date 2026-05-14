@@ -1,0 +1,4 @@
+analysis,information_fraction,efficacy_z_boundary,futility_z_boundary,nominal_p_upper,nominal_p_lower
+1,0.33,3.71,0.377,1.04e-4,0.647
+2,0.67,2.511,1.278,0.00587,0.266
+3,1,1.993,1.993,0.0139,0.0677
